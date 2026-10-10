@@ -33,6 +33,7 @@
 | Project | Description |
 |---------|-------------|
 | [**Evil-M5Project**](https://github.com/7h30th3r0n3/Evil-M5Project) | WiFi penetration testing toolkit for M5Stack devices |
+| [**Flipper-EvilRelay**](https://github.com/7h30th3r0n3/Flipper-EvilRelay) | ISO-DEP (ISO 14443-4) NFC relay for the Flipper Zero |
 | [**Raspyjack**](https://github.com/7h30th3r0n3/Raspyjack) | Raspberry Pi based physical attack platform |
 | [**Evil-BW16**](https://github.com/7h30th3r0n3/Evil-BW16) | BW16 WiFi security testing |
 | [**NanoC6-ESP32-Honeypot**](https://github.com/7h30th3r0n3/NanoC6-ESP32-Honeypot) | ESP32 WiFi honeypot for threat detection |
