@@ -36,14 +36,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7h30th3r0n3&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="150" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=7h30th3r0n3&theme=github-compact&hide_border=true" alt="Activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=7h30th3r0n3&style=flat-square&color=blue&label=Profile+Views" alt="Profile views" />
-</p>
-
 ---
 
 <h2 align="center">⚡ Hardware & Embedded Security</h2>
