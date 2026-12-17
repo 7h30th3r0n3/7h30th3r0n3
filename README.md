@@ -25,6 +25,27 @@
 
 ---
 
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=7h30th3r0n3&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=7h30th3r0n3&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7h30th3r0n3&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="150" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=7h30th3r0n3&theme=github-compact&hide_border=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=7h30th3r0n3&style=flat-square&color=blue&label=Profile+Views" alt="Profile views" />
+</p>
+
+---
+
 <h2 align="center">⚡ Hardware & Embedded Security</h2>
 <p align="center">ESP32, M5Stack, Raspberry Pi - offensive toolkits for red team operations.</p>
 
@@ -109,27 +130,6 @@
 | [**GHSA-g797-4rh6-m2xp**](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-g797-4rh6-m2xp) | TeamPass Authorization Bypass via copy_item (CVSS 6.5) |
 | [**GHSA-mq79-9x3w-997j**](https://github.com/AmauriC/tarteaucitron.js/security/advisories/GHSA-mq79-9x3w-997j) | tarteaucitron.js Stored XSS via respond() / Elfsight (CVSS 8.7) |
 </div>
-
----
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=7h30th3r0n3&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=7h30th3r0n3&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7h30th3r0n3&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="150" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=7h30th3r0n3&theme=github-compact&hide_border=true" alt="Activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=7h30th3r0n3&style=flat-square&color=blue&label=Profile+Views" alt="Profile views" />
-</p>
 
 ---
 
