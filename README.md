@@ -108,22 +108,35 @@
 <h2 align="center">🔬 CVE Research</h2>
 <p align="center">Vulnerability discovery and ethical proof-of-concept development.</p>
 
+<h3 align="center">🏷️ Discovered & Reported</h3>
+<p align="center">Vulnerabilities I found and responsibly disclosed, with assigned CVE / GHSA identifiers.</p>
+
+<div align="center">
+
+| CVE / Advisory | Details |
+|----------------|---------|
+| [**CVE-2026-39191**](https://gist.github.com/7h30th3r0n3/0417c90c483638a47c269ca535dfae99) | StandVoice SQLi to RCE (CVSS 10.0) |
+| [**CVE-2024-42533**](https://gist.github.com/7h30th3r0n3/eae27e0eed39741365c55dfd46b57dc8) | StandVoice SQLi (CVSS 9.8) |
+| [**GHSA-q4vh-9jrc-86m2**](https://github.com/cloud-gouv/securix/security/advisories/GHSA-q4vh-9jrc-86m2) | Securix Local Privilege Escalation via path traversal in upgrade --subdir (CVSS 8.8) |
+| [**GHSA-mq79-9x3w-997j**](https://github.com/AmauriC/tarteaucitron.js/security/advisories/GHSA-mq79-9x3w-997j) | tarteaucitron.js Stored XSS via respond() / Elfsight (CVSS 8.7) |
+| [**CVE-2026-39192**](https://gist.github.com/7h30th3r0n3/d3063b5d02a41745bc5f2e4b44b272c1) | StandVoice Sensitive File Exposure (CVSS 7.5) |
+| [**CVE-2026-53625**](https://github.com/glpi-project/glpi/security/advisories/GHSA-94rp-v9f2-5rj7) | GLPI Privilege Escalation via authtype API manipulation (CVSS 7.5) |
+| [**GHSA-g797-4rh6-m2xp**](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-g797-4rh6-m2xp) | TeamPass Authorization Bypass via copy_item (CVSS 6.5) |
+| [**CVE-2026-49469**](https://github.com/glpi-project/glpi/security/advisories/GHSA-3cgm-rj32-hfwf) | GLPI LDAP injection (CVSS 4.6) |
+| [**CVE-2025-63292**](https://gist.github.com/7h30th3r0n3/1a0fadb19f1528e3d3f6bad9f680c3b0) | Freebox IMSI Leak EAP-SIM (CVSS 4.3) |
+
+</div>
+
+<h3 align="center">🧪 Proof-of-Concept & Reproductions</h3>
+<p align="center">Ethical PoCs I built for publicly disclosed CVEs in third-party projects.</p>
+
 <div align="center">
 
 | CVE | Details |
 |-----|---------|
-| [**CVE-2025-51586**](https://github.com/7h30th3r0n3/CVE-2025-51586-PrestaShop-PoC) | PrestaShop vulnerability PoC |
-| [**CVE-2026-9082**](https://github.com/7h30th3r0n3/CVE-2026-9082-Drupal-PoC) | Drupal Core SQL injection via JSON:API on PostgreSQL PoC (CVSS 9.8) |
-| [**CVE-2026-48019**](https://github.com/7h30th3r0n3/CVE-2026-48019) | Laravel CRLF injection in email validation PoC (CVSS 8.9) |
-| [**CVE-2024-42533**](https://gist.github.com/7h30th3r0n3/eae27e0eed39741365c55dfd46b57dc8) | StandVoice SQLi (CVSS 9.8) |
-| [**CVE-2026-39191**](https://gist.github.com/7h30th3r0n3/0417c90c483638a47c269ca535dfae99) | StandVoice SQLi to RCE (CVSS 10.0) |
-| [**CVE-2026-39192**](https://gist.github.com/7h30th3r0n3/d3063b5d02a41745bc5f2e4b44b272c1) | StandVoice Sensitive File Exposure (CVSS 7.5) |
-| [**CVE-2025-63292**](https://gist.github.com/7h30th3r0n3/1a0fadb19f1528e3d3f6bad9f680c3b0) | Freebox IMSI Leak EAP-SIM (CVSS 4.3) |
-| [**CVE-2026-53625**](https://github.com/glpi-project/glpi/security/advisories/GHSA-94rp-v9f2-5rj7) | GLPI Privilege Escalation via authtype API manipulation (CVSS 7.5) |
-| [**CVE-2026-49469**](https://github.com/glpi-project/glpi/security/advisories/GHSA-3cgm-rj32-hfwf) | GLPI LDAP injection (CVSS 4.6) |
-| [**GHSA-g797-4rh6-m2xp**](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-g797-4rh6-m2xp) | TeamPass Authorization Bypass via copy_item (CVSS 6.5) |
-| [**GHSA-mq79-9x3w-997j**](https://github.com/AmauriC/tarteaucitron.js/security/advisories/GHSA-mq79-9x3w-997j) | tarteaucitron.js Stored XSS via respond() / Elfsight (CVSS 8.7) |
-| [**GHSA-q4vh-9jrc-86m2**](https://github.com/cloud-gouv/securix/security/advisories/GHSA-q4vh-9jrc-86m2) | Securix Local Privilege Escalation via path traversal in upgrade --subdir (CVSS 8.8) |
+| [**CVE-2026-9082**](https://github.com/7h30th3r0n3/CVE-2026-9082-Drupal-PoC) | Drupal Core SQL injection via JSON:API on PostgreSQL (CVSS 9.8) |
+| [**CVE-2026-48019**](https://github.com/7h30th3r0n3/CVE-2026-48019) | Laravel CRLF injection in email validation (CVSS 8.9) |
+| [**CVE-2025-51586**](https://github.com/7h30th3r0n3/CVE-2025-51586-PrestaShop-PoC) | PrestaShop AdminLogin email enumeration |
 </div>
 
 ---
