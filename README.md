@@ -113,6 +113,8 @@
 | CVE | Details |
 |-----|---------|
 | [**CVE-2025-51586**](https://github.com/7h30th3r0n3/CVE-2025-51586-PrestaShop-PoC) | PrestaShop vulnerability PoC |
+| [**CVE-2026-9082**](https://github.com/7h30th3r0n3/CVE-2026-9082-Drupal-PoC) | Drupal Core SQL injection via JSON:API on PostgreSQL PoC (CVSS 9.8) |
+| [**CVE-2026-48019**](https://github.com/7h30th3r0n3/CVE-2026-48019) | Laravel CRLF injection in email validation PoC (CVSS 8.9) |
 | [**CVE-2024-42533**](https://gist.github.com/7h30th3r0n3/eae27e0eed39741365c55dfd46b57dc8) | StandVoice SQLi (CVSS 9.8) |
 | [**CVE-2026-39191**](https://gist.github.com/7h30th3r0n3/0417c90c483638a47c269ca535dfae99) | StandVoice SQLi to RCE (CVSS 10.0) |
 | [**CVE-2026-39192**](https://gist.github.com/7h30th3r0n3/d3063b5d02a41745bc5f2e4b44b272c1) | StandVoice Sensitive File Exposure (CVSS 7.5) |
